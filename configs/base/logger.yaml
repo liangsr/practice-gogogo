@@ -1,0 +1,12 @@
+options:
+  path: "./logs"
+  maxSize: 10
+  maxBackups: 5
+  maxAge: 30
+  compress: true
+  console: true
+# 日志分类 可以配置多个, 每个分类可以配置不同的日志级别
+# 级别说明: debug(-1), info(1), warn(2), error(3), dpanic(4), panic(5), fatal(6)
+categories:
+  - name: "auth"
+    level: -1

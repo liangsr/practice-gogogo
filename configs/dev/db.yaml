@@ -1,0 +1,9 @@
+host: "192.168.2.222"
+port: 3306
+username: "smart_eye_v2"
+database: "smart-eye-v2"
+password: "JIAbainong1."
+charset: "utf8"
+maxIdleConns: 5
+maxOpenConns: 20
+connMaxLifetime: "1h"

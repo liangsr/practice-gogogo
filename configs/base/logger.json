@@ -1,0 +1,14 @@
+{
+    "path": "./logs",
+    "maxSize": 10,
+    "maxBackups": 5,
+    "maxAge": 30,
+    "compress": true,
+    "console": true,
+    "categories": [
+        {
+            "name": "auth",
+            "level": "debug"
+        }
+    ]
+}

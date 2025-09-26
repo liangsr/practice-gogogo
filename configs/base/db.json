@@ -1,0 +1,12 @@
+{
+    "host": "localhost",
+    "port": 3306,
+    "username": "smart_eye_v2",
+    "database": "smart-eye-v2",
+    "password": "JIAbainong1.",
+    "charset": "utf8",
+    "maxIdleConns": 10,
+    "maxOpenConns": 100,
+    "connMaxLifetime": "1h",
+    "type": "mysql"
+}

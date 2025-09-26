@@ -1,0 +1,5 @@
+{
+    "port": 5859,
+    "site_url": "http://localhost:5858",
+    "ws_url": "ws://localhost:5858/ws"
+}
